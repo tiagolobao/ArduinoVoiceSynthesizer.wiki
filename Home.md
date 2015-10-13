@@ -14,10 +14,6 @@ A lista foi feita a partir de todas as combinações possíveis que formam fonem
 1. O amplificador não funciona muito bem pois ele não da muita potência ao som.
 2. Ainda não diferencia silabas tônicas, acentuação e etc.
 3. Um SD card formatado como FAT não permite um número grande de arquivos armazenados no root. Talvez tenha fazer uma modificação na biblioteca do SimpleSDAudio para acessar uma diretório diferente.
-
-
-
-
-
-
+4. A Maioria das palavras de origem estrangeira não possuem suporte para a separaçaõ, já que não se incluem em algumas normas da gramática e algumas como "Pizza" São consideradas como especiais e possuem uma gravação só pra elas.
+5. A letra 'X' não possui regra para os fonemas, ou seja, cada caso é um caso, portanto algumas palavras com 'X' não serão pronunciadas corretamente.
 
